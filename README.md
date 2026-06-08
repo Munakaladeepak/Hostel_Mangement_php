@@ -225,6 +225,9 @@ To access the admin features, use the default credentials seeded by the setup sc
 - **Admin Password:** `admin123`
 
 ---
+## Live Link of Project:
+To acess the live project 
+    Link == > `https://hostelmanagement9652.liveblog365.com/`
 
 ## 👥 Authors & SVREC Team
 
